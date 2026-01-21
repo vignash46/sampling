@@ -44,26 +44,28 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The survey aims to identify the main causes of high turnover in entry- and lower-level positions at the tech company. It will collect employee feedback on job satisfaction, compensation, career opportunities, work-life balance, and management support to understand what factors are driving voluntary exits and what changes could improve retention.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population: All current entry-level and lower-level employees across all departments.
+Sampling frame: The company's internal HR employee database (list of all eligible employees with email addresses or employee IDs).
+Sampling units: Individual employees 
+Overall sampling strategy: Stratified random sampling. Stratify by department (e.g., engineering, sales, support, operations) to ensure representation across teams where turnover varies. Within each stratum, use simple random sampling to select participants proportionally to department size.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. On a scale of 1 to 5, how satisfied are you with your current role overall? (1 = Very Dissatisfied, 5 = Very Satisfied)
+2. How likely are you to leave the company in the next 12 months? (1 = Very Unlikely, 5 = Very Likely)
+3. What is the primary reason you might consider leaving? (Select one: Compensation/pay, Lack of career growth, Work-life balance, Management issues, Company culture, Workload, Other - please specify)
+4. On a scale of 1 to 5, how satisfied are you with your current compensation and benefits? (1 = Very Dissatisfied, 5 = Very Satisfied)
+5. On a scale of 1 to 5, how would you rate the opportunities for career advancement in your role? (1 = Very Poor, 5 = Excellent)
+6. How often do you feel overwhelmed by your workload? (Never, Rarely, Sometimes, Often, Always)
+7. On a scale of 1 to 5, how supported do you feel by your direct manager? (1 = Not at all supported, 5 = Very supported)
+8. What one change would most improve your job satisfaction and make you more likely to stay? (Open-ended)
+9. Would you recommend this company as a place to work to a friend or colleague? (Yes / No / Maybe + optional why)
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +73,20 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Stratified multi-stage cluster sampling (area frame + telephone frame).
+2. Sample size: Approximately 20,000 respondents
+3. Target population: Canadian residents aged 15 and over living in private dwellings in the 10 provinces (excluding territories, institutions, and Indigenous reserves).
+4. Sampling frame: Combined landline and cell telephone frame (updated from previous cycles) + area frame for better coverage.
+5. Survey mode(s): Computer-assisted telephone interviewing (CATI) or electronic questionnaire (EQ). Respondents interviewed in the official language of their choice.
+6. Timeline: Data collection from September 2018 to December 2018.
+7. Response rate: 41.9% overall.
+8. Weights: Final person weights calibrated to population totals using census data, adjusted for rejective sampling (non-volunteers), and calibrated to match 2017 Canadian Income Survey income distribution by province. Bootstrap weights for variance estimation.
+9. Data processing: Editing for consistency, coding of open-ended responses, imputation for partial non-response.
+10. Cleaning, imputation, etc: Imputation using donor records (score function + random selection from donors) or mean imputation when donor not possible. Imputation for income (linked to 2017 T1FF for consenting respondents), donations, formal/informal volunteering variables. Editing for logical inconsistencies, suppression for confidentiality.
+11. Sources of error: Non-response bias (younger and urban residents less likely to respond), coverage error (under-coverage of households without good contact info), measurement error (recall bias in volunteering hours), sampling error (cluster design increases variance).
+12. Limitations, known biases, etc: Telephone mode excludes some groups (e.g., no landline/cell), non-response bias (demographic differences), self-reported data (social desirability bias in giving/volunteering), recall bias (long reference periods for volunteering hours), limited coverage in rural/remote areas, linkage objections (some respondents objected to tax data linkage).
+13. Link to documentation and any additional sources used: 
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
